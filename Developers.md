@@ -77,7 +77,6 @@ Issues and pull requests are welcome.
 Each is an issue; none is promised.
 
 - The take-over door: pairing lights into the box's own mesh for people without an account, a database, or a desire to have either.
-- A hosted update feed, so Home Assistant offers new releases with an Update entity.
 - Identify a fixture before Save, with keys that are not yet stored.
 - Failure injection on the bench, so the recovery paths can be watched reacting.
 - A "Visit" link from the box's Home Assistant device page. Home Assistant shows that link only for a device running ESPHome's `web_server`, which this box deliberately does not (its controls would let the box drive lights outside the guard); the ask to ESPHome is for a board serving its own pages to report its port.
