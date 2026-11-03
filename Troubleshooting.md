@@ -50,7 +50,7 @@ Whatever state a box is in, the flasher page with **Erase device** checked bring
 Open an [issue](https://github.com/clwill/amble-home/issues). Please include:
 
 - The **board** and the **browser and operating system** you flashed from.
-- The **firmware version** (from the flasher page at the time, or the compile date on the box's device page in Home Assistant).
+- The **firmware version** (the flasher page shows it under the button; Home Assistant shows it on the box's device page as "amble-home 1.0.1" or similar).
 - **Which step** you were on, what you did, what you expected, what happened.
 - What the box's **Home page** showed, and the **diagnostic counters** from Home Assistant (sent, replies, timeouts, refused, send failures, unknown sources, Mesh up).
 - The light's **model** and family, if the problem is a light.
