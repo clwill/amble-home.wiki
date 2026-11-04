@@ -18,7 +18,7 @@ For a C6 box, use `amble-home-c6.yaml` and `amble-home-esp32c6.ota.bin`. The upl
 
 ## From Home Assistant (the easy way)
 
-The box checks for a new release once after it boots and every hour after that, by fetching the flasher page's manifest. When there is one, the box's device page in Home Assistant shows an **Update** row with the new version, the release notes link and an **Install** button. Press it: the box downloads the release over HTTPS, checks it, reboots into it and is back on the mesh within a minute, with everything on it kept. The box never installs an update on its own; it only tells you one exists.
+The box checks for a new release once after it boots and every hour after that, by fetching the flasher page's manifest. When there is one, the box's device page in Home Assistant shows an **Update** row with the new version, the release notes link and an **Install** button. Press it: the box downloads the release over HTTPS, checks it, reboots into it and is back on the mesh within a minute, with everything on it kept. The same update also appears under **Settings → Updates**, beside your other devices and add-ons, with the same Install and Skip buttons; the box only checks hourly, so a **Restart** from the device page makes it look at once. The box never installs an update on its own; it only tells you one exists.
 
 A box flashed with a release older than 1.1.0 does not have the feed. Update that box once from the flasher page or over the air, and from then on Home Assistant offers the rest.
 
