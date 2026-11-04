@@ -42,7 +42,7 @@ Whichever door you used, the page lists your fixtures by the name the amaran app
 
 *The Edit page after fetching from an account, on a box that already had fixtures saved: one was renamed in the app, one is new, one is gone.*
 
-- **ID** flashes a saved fixture so you can tell which is which. It works only for fixtures already on the box, so save first, then identify.
+- **ID** flashes a fixture the box already holds, so you can tell which is which. The Edit page opens with those fixtures listed and ID live on each, before any fetch; a fetch replaces the list with your account's or the database's, and ID keeps working on the rows the box has. A fixture that is new in the list cannot be flashed until it is saved: Save first, then identify.
 - **Set PIN** locks Save, ID and the sign-in behind a 4 to 8 digit PIN. The Home page stays open. Enter `0000` to remove the PIN. Five wrong tries lock it for 30 seconds. This is a casual lock for a shared household network, over plain HTTP, not a security boundary.
 
 ## When things change in the amaran app
