@@ -39,6 +39,7 @@ Problems by stage, then how to recover a box, then how to report what is left.
 - **The box is not discovered.** Add the ESPHome integration by hand with the box's address. Discovery needs Home Assistant and the box on the same network segment, or mDNS forwarded between them.
 - **Entity ids changed.** You have a new box (a new name) or you erased it and it is a new device. Rename the entities, or re-point scenes and dashboards. Renaming a light in the amaran app does not do this; see [[Home Assistant]].
 - **One light stays unavailable after an update or a Wi-Fi drop** while the others came back. The box has it (its Home page shows the light heard), and Home Assistant missed that light's first state after reconnecting. Reload the box's integration entry: Settings, Devices and services, ESPHome, the box, the three-dot menu, **Reload**. Changing the light from the amaran app brings it back too. A known bug, on the [issues](https://github.com/clwill/amble-home/issues) list.
+- **After a rename, the Identify button still shows the old name** while the light itself shows the new one. Home Assistant refreshes a button's name one reconnect late. Reload the box's integration entry (same steps as above), or wait: it corrects itself the next time the box restarts or updates. Home Assistant's behavior, tracked as [#13](https://github.com/clwill/amble-home/issues/13).
 - **I can't find a "Visit" link to the box.** There is none; bookmark the box's address ([[Home Assistant]]).
 
 ## Recovering a box
