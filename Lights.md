@@ -25,6 +25,7 @@ These fixtures have been driven from Home Assistant through amble-home with thei
 | amaran 150c | color (HSI) | in the author's studio daily since 2026-10-27 |
 | amaran Ace 25c | color (HSI) | in the author's studio daily since 2026-10-27 |
 | amaran B7c | color (HSI), screw-in bulb | in the author's studio since 2026-11-04: paired in the amaran app after the studio was live, imported through the account door with Refresh on the running box, then driven from Home Assistant through a range of colors and intensities |
+| amaran Halo 60x, Halo 100x | bi-color (CCT), COB light | in the author's studio since 2026-11-22: imported through the account door on the running box, then on/off, brightness from 1 to 100 % and CCT from 2700 to 6500 K, each read back from the light |
 | amaran T2c | color (HSI), tube | in the author's studio daily since 2026-10-27 |
 | amaran T4c (two units) | color (HSI), tube | in the author's studio daily since 2026-10-27 |
 | amaran P60c | color (HSI), panel | the bench fixture: on/off, brightness, CCT, color, green/magenta, status read-back |
