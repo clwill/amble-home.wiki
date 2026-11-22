@@ -21,8 +21,8 @@ These fixtures have been driven from Home Assistant through amble-home with thei
 
 | Model | Family | What was verified |
 |---|---|---|
-| amaran 100d (two units) | single color | in the author's studio daily since 2026-10-27 |
-| amaran 150c | color (HSI) | in the author's studio daily since 2026-10-27 |
+| amaran 100d (two units) | single color | in the author's studio daily from 2026-10-27 to 2026-11-22 |
+| amaran 150c | color (HSI) | in the author's studio daily from 2026-10-27 to 2026-11-16 |
 | amaran Ace 25c | color (HSI) | in the author's studio daily since 2026-10-27 |
 | amaran B7c | color (HSI), screw-in bulb | in the author's studio since 2026-11-04: paired in the amaran app after the studio was live, imported through the account door with Refresh on the running box, then driven from Home Assistant through a range of colors and intensities |
 | amaran Halo 60x, Halo 100x | bi-color (CCT), COB light | in the author's studio since 2026-11-22: imported through the account door on the running box, then on/off, brightness from 1 to 100 % and CCT from 2700 to 6500 K, each read back from the light |
