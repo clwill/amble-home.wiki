@@ -36,7 +36,7 @@ For fixtures with neither an account nor a database: the box would pair the ligh
 
 ## The fixture list
 
-Whichever door you used, the page lists your fixtures by the name the amaran app gives them. Check the ones **this box** should control. Each row says what changed since the last Save: *new*, *renamed* (with the old name) or *gone*. Press **Save**: the box stores the keys and your selection and reboots. Within about half a minute the Home page shows the fixtures and Home Assistant has the lights.
+Whichever door you used, the page lists your fixtures by the name the amaran app gives them, in alphabetical order (from 1.1.5; the Home page uses the same order). Check the ones **this box** should control. Each row says what changed since the last Save: *new*, *renamed* (with the old name) or *gone*. Press **Save**: the box stores the keys and your selection and reboots. Within about half a minute the Home page shows the fixtures and Home Assistant has the lights.
 
 ![The Edit page after a fetch: the three doors above, and below them four fixtures listed with one marked renamed, one new and one no longer in the account](images/edit-page.png)
 
