@@ -2,6 +2,10 @@ The amble-home box needs two things from your amaran setup: the **mesh keys** th
 
 Open the Edit page from the box's Home page (`http://amble-home.local/`, then **Edit**). The page works from any browser on your network, phones included.
 
+## If you have only used Sidus Link
+
+amble-home reads your lights from the **amaran** app, not from Sidus Link. If your lights are set up only in Sidus Link, both doors come up empty. Install the amaran app (the desktop app or the phone app), sign in, and bring your Sidus Link lights across into it; then come back and use either door. A user who did this reported it took a few minutes and the account door then found every light.
+
 ## Door 1: your amaran account
 
 Sign in with the email, password and region of the amaran account your lights are registered to. This is the only path for people who use the amaran app on a phone or tablet.

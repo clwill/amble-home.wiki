@@ -21,6 +21,7 @@ These fixtures have been driven from Home Assistant through amble-home with thei
 
 | Model | Family | What was verified |
 |---|---|---|
+| amaran 100x | bi-color (CCT), COB light | reported by a user on 1.1.5: imported through the account door, then on/off, brightness from 1 to 100 % and CCT from 2700 to 6500 K, each read back from the light |
 | amaran 100d (two units) | single color | in the author's studio daily from 2026-10-27 to 2026-11-22 |
 | amaran 150c | color (HSI) | in the author's studio daily from 2026-10-27 to 2026-11-16 |
 | amaran Ace 25c | color (HSI) | in the author's studio daily since 2026-10-27 |
@@ -30,6 +31,7 @@ These fixtures have been driven from Home Assistant through amble-home with thei
 | amaran T4c (two units) | color (HSI), tube | in the author's studio daily since 2026-10-27 |
 | amaran P60c | color (HSI), panel | the bench fixture: on/off, brightness, CCT, color, green/magenta, status read-back |
 | amaran Ray 60c | color (HSI), COB light | in the author's studio since 2026-11-16: paired in the amaran app, imported through the account door on the running box, then on/off, brightness from 1 to 100 %, CCT from 2300 to 10000 K and color, each read back from the light |
+| Aputure MC | color (HSI), mini light | reported by a user on 1.1.5: imported through the account door, then on/off, brightness from 1 to 100 %, CCT from 3200 to 6500 K and color, each read back from the light |
 | amaran Verge Max | bi-color (CCT), panel | imported through the account door; on/off, brightness and CCT read back |
 
 ## Should work
