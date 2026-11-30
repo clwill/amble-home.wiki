@@ -11,7 +11,7 @@ The box is one device. Its page in Home Assistant lists everything below.
 For every fixture you checked on the Edit page:
 
 - **A light**, named as in the amaran app. On/off, brightness, color temperature within the fixture's range, and color (hue and saturation) on fixtures that have it. Turning a light on brings it back exactly as it was when it went off, because the fixture itself remembers its look.
-- **A green/magenta number**, from −10 to +10, on fixtures that have the adjustment. On fixtures that do not, the control is present but hidden by default.
+- **A green/magenta number**, from −10 to +10, on fixtures that have the adjustment. Positive values shift toward green, negative toward magenta, and 0 is neutral (seen by a user on a T4c; the box sends every fixture the same scale the amaran app uses). On fixtures that do not, the control is present but hidden by default.
 - **An identify button**, which flashes that light so you can tell which is which.
 
 Color temperature and color are exclusive modes on the fixture, as in the app: whichever you set last wins.

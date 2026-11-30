@@ -8,7 +8,7 @@ Every amaran and Aputure light that the amaran app can pair speaks the same Blue
 | Intensity | brightness |
 | CCT (color temperature) | color temperature, within the fixture's own range |
 | HSI (hue, saturation, intensity) | color, on fixtures that have it |
-| Green/magenta | a number from −10 to +10, on fixtures that have it |
+| Green/magenta | a number from −10 (magenta) to +10 (green), on fixtures that have it |
 | the light's current state | read back and shown, about every 15 seconds |
 
 **Brightness in whole percents.** Some fixtures keep tenths of a percent and some keep only whole percents and drop the rest; nothing in the app's tables says which. The box finds out from the fixture's own reply the first time you change its brightness, and from then on sends that fixture the whole percent Home Assistant's slider shows, so 15 % stays 15 % (from 1.1.2; before that it could spring back to 14). It learns this again after each restart, and fixtures that keep fractions are sent exactly what you asked for.
