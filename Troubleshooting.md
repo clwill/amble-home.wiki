@@ -14,11 +14,15 @@ Problems by stage, then how to recover a box, then how to report what is left.
 - **The box will not join.** The network must be 2.4 GHz; the ESP32 does not see 5 GHz networks. Check the password, and that the network is not hidden or restricted to known devices.
 - **No "Connect to Wi-Fi" in the dialog.** The page is not hearing the box: wrong port (see above), or the box is still in install mode (tap RESET). Or use the fallback: join the `amble-home-xxxxxx` network the box makes and set up Wi-Fi from the page that appears (`http://192.168.4.1/` if it does not).
 - **`amble-home.local` does not open.** Some networks and some Windows setups do not resolve `.local` names. Use the box's full name (`amble-home-xxxxxx.local`) or its IP address from your router's device list. With two boxes, `amble-home.local` answers from whichever is quicker; use full names.
-- **The box is on a separate IoT network.** It needs to reach Home Assistant on port 6053, and you need to reach it on port 80 (its pages) and 3232 (over-the-air updates).
+- **The box is on a separate IoT network.** Home Assistant needs to reach the box on port 6053, and you need to reach it on port 80 (its pages) and 3232 (over-the-air updates). If that network also blocks the internet, allow the box out on HTTPS (TCP 443) to:
+  - `us.sidus.link` (or `eu.sidus.link` / `cn.sidus.link`, for the region you sign in to): the account door's sign-in. Only while you sign in; the database door needs nothing.
+  - `clwill.github.io`: the update feed, checked once an hour. If it's blocked, Home Assistant's Update row shows no versions; the flasher page still updates the box.
+
+  Allow these by name, not by address: both sit on shared hosting whose addresses change. A name-based rule only works when the box's DNS lookups go through your router, so the router sees which name the box asked for; if your IoT network hands out another DNS server, or redirects DNS elsewhere, name rules never match. On UniFi you could leave the IoT network's DNS server on Auto (the gateway) and allow the hosts with a Domain network list (Settings, Networks, Network Lists) in a firewall policy above the IoT block.
 
 ## The Edit page
 
-- **Account sign-in fails at once.** The box has no internet: it is on its own setup network, or your network blocks it. The box makes the sign-in call, not your browser.
+- **Account sign-in fails at once.** The box can't reach amaran: it is on its own setup network, or your network blocks it. The box needs HTTPS (port 443) to `us.sidus.link`, or your region's; see the IoT network entry under Wi-Fi.
 - **"Account not found" or a sign-in error with a code.** Wrong region, email or password; try the region the app signs you into. Code 20014 is amaran's "no such account".
 - **Signed in, but no fixtures, or the wrong ones.** The account must be the one your lights are paired to in the amaran app. Lights paired in Sidus Link only need bringing into the amaran app first ([[Lights]]).
 - **The database will not open.** Quit the amaran desktop app and try again; make sure you picked `amaran.db` in the `_secure_id` folder ([[Importing]]). The page cannot read the phone app's data.
