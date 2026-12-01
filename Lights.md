@@ -38,7 +38,7 @@ These fixtures have been driven from Home Assistant through amble-home with thei
 
 Any light in the amaran app's tables with the same capability flags as a tested one. The protocol does not change per model; only the flags do. That covers the COB lights (the 60/100/200/300 d, x, c and S series, Halo, Ray), the panels, the tubes (T series), the LED mats (F series), the Accent series, and the Aputure families the app knows (Light Storm, Electro Storm, Nova, INFINIBAR, INFINIMAT, Storm). The repository table lists each one as *Expected*, with what it maps.
 
-**One known exception.** The Aputure MT Pro (a mini pixel tube) is not compatible: see *Lights the box cannot drive* below. Nobody has driven another pixel tube or bar yet (the amaran PT tubes, INFINIBAR), so treat that family as uncertain until someone reports one either way.
+**One known exception.** A user reports that an Aputure MT Pro (a mini pixel tube) on current fixture firmware shows its state in Home Assistant but ignores every command from the box, while other lights on the same mesh work ([issue 18](https://github.com/clwill/amble-home/issues/18)). Nobody has driven another pixel tube or bar yet (the amaran PT tubes, INFINIBAR), so treat that family as uncertain until someone reports one either way.
 
 A handful of models have no capability entry in the app's table (*Unknown* in the repository table, 14 at the time of writing). For those the box falls back to on/off and brightness.
 
@@ -46,9 +46,8 @@ A handful of models have no capability entry in the app's table (*Unknown* in th
 
 ## Lights the box cannot drive
 
-Apart from the MT Pro entry, which is a user's report, this section is research, not test results. It comes from Aputure's and amaran's own documentation; nothing else here has been tried.
+This section is research, not test results. It comes from Aputure's and amaran's own documentation; nothing here has been tried.
 
-- **The Aputure MT Pro, on current fixture firmware.** Reported by a user ([issue 18](https://github.com/clwill/amble-home/issues/18)): it shows its state in Home Assistant but ignores every command from the box. It obeys only the amaran app itself, and amble-home is built so that the app keeps working beside it and will not impersonate the app. Keep driving this light from the amaran app.
 - **Lights without a Sidus Mesh radio.** Aputure's support pages say Sidus Link controls "all Aputure and amaran lights since the release of the LS 300dII" (2019). Lights older than that generation carry no Bluetooth mesh at all, only a 2.4 GHz remote or nothing: the first-generation Light Storm 120d, 120t and 300d, the amaran AL-series panels (AL-528, AL-H198, AL-M9, AL-MX, AL-MW, Tri-8 and the like), and the HR672 family. They cannot be paired in the amaran app, so they cannot be imported, so amble-home cannot see them. There is no workaround.
 - **The Sidus Link Bridge** (discontinued) is a Wi-Fi to mesh gateway for the Sidus Link app, not a light; amble-home neither needs it nor talks to it.
 - **Lights paired only in Sidus Link.** amble-home reads your mesh from the **amaran** app's account or database. amaran says every Sidus Mesh light pairs with the amaran app and that an existing Sidus Link setup can be brought across; do that first, then import. Features that exist only in Sidus Link (motorized yokes, electronic mounts) are not mapped either way.
