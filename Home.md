@@ -1,4 +1,4 @@
-**amble-home** puts amaran (Aputure) Bluetooth-mesh studio lights into Home Assistant as real devices, on a small ESP32 board you flash from your browser. The [README](https://github.com/clwill/amble-home#readme) says what it is and why; this wiki is the detail.
+**amble-home** puts amaran Bluetooth-mesh studio lights into Home Assistant as real devices, on a small ESP32 board you flash from your browser. The [README](https://github.com/clwill/amble-home#readme) says what it is and why; this wiki is the detail.
 
 ## Start here
 
@@ -9,7 +9,7 @@
 
 ## When you need it
 
-- [[Lights]]: which amaran and Aputure fixtures run through amble-home today, which should, and which cannot.
+- [[Lights]]: which amaran fixtures run through amble-home today, which should, which cannot, and where Aputure lights stand.
 - [[Updating]]: how a box gets a new release, and what it keeps.
 - [[Troubleshooting]]: what goes wrong at each step, how to recover a box, and how to report a problem.
 

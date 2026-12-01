@@ -1,4 +1,8 @@
-Every amaran and Aputure light that the amaran app can pair speaks the same Bluetooth mesh and the same light commands. amble-home drives those commands, so what matters is not the model but **whether the light is a Sidus Mesh light** and **what it can do**. The full model-by-model table is [docs/fixtures.md](https://github.com/clwill/amble-home/blob/main/docs/fixtures.md) in the repository, generated from the amaran app's own fixture tables (94 fixtures at the time of writing).
+amble-home is built and tested for **amaran** lights. Every amaran light proven so far speaks the same Bluetooth mesh and the same light commands, on current fixture firmware too, so what matters is not the model but **what the light can do**.
+
+**Aputure lights** (and the SGC tubes) pair in the amaran app as well and share many of the same commands, so they may work, and two do: the Accent B7c and the MC. One is reported not to, the MT Pro. The rest are untested and nothing is promised for them; if you run one, a report either way is welcome.
+
+The full model-by-model table is [docs/fixtures.md](https://github.com/clwill/amble-home/blob/main/docs/fixtures.md) in the repository, generated from the amaran app's own fixture tables (94 fixtures at the time of writing).
 
 ## What amble-home maps
 
@@ -25,7 +29,7 @@ These fixtures have been driven from Home Assistant through amble-home with thei
 | amaran 100d (two units) | single color | in the author's studio daily from 2026-10-27 to 2026-11-22 |
 | amaran 150c | color (HSI) | in the author's studio daily from 2026-10-27 to 2026-11-16 |
 | amaran Ace 25c | color (HSI) | in the author's studio daily since 2026-10-27 |
-| amaran B7c | color (HSI), screw-in bulb | in the author's studio since 2026-11-04: paired in the amaran app after the studio was live, imported through the account door with Refresh on the running box, then driven from Home Assistant through a range of colors and intensities |
+| Aputure Accent B7c | color (HSI), screw-in bulb | in the author's studio since 2026-11-04: paired in the amaran app after the studio was live, imported through the account door with Refresh on the running box, then driven from Home Assistant through a range of colors and intensities |
 | amaran Halo 60x, Halo 100x | bi-color (CCT), COB light | in the author's studio since 2026-11-22: imported through the account door on the running box, then on/off, brightness from 1 to 100 % and CCT from 2700 to 6500 K, each read back from the light |
 | amaran T2c | color (HSI), tube | in the author's studio daily since 2026-10-27 |
 | amaran T4c (two units) | color (HSI), tube | in the author's studio daily since 2026-10-27 |
@@ -36,9 +40,17 @@ These fixtures have been driven from Home Assistant through amble-home with thei
 
 ## Should work
 
-Any light in the amaran app's tables with the same capability flags as a tested one. The protocol does not change per model; only the flags do. That covers the COB lights (the 60/100/200/300 d, x, c and S series, Halo, Ray), the panels, the tubes (T series), the LED mats (F series), the Accent series, and the Aputure families the app knows (Light Storm, Electro Storm, Nova, INFINIBAR, INFINIMAT, Storm). The repository table lists each one as *Expected*, with what it maps.
+Any **amaran** light in the app's tables with the same capability flags as a tested one. Across the amaran range the protocol has not changed per model; only the flags do. That covers the COB lights (the 60/100/200/300 d, x, c and S series, Halo, Ray), the panels, the tubes (T series), the LED mats (F series) and the mini lights. The repository table lists each one as *Expected*, with what it maps.
 
-**One known exception.** A user reports that an Aputure MT Pro (a mini pixel tube) on current fixture firmware shows its state in Home Assistant but ignores every command from the box, while other lights on the same mesh work ([issue 18](https://github.com/clwill/amble-home/issues/18)). Nobody has driven another pixel tube or bar yet (the amaran PT tubes, INFINIBAR), so treat that family as uncertain until someone reports one either way.
+## Aputure lights: may work, not promised
+
+The amaran app also pairs Aputure's own lights (Light Storm, Electro Storm, Nova, INFINIBAR, INFINIMAT, STORM, the MC and MT minis) and the SGC tubes, and the box imports whatever the app holds. They are outside what the project is built and tested for. The repository table lists them as *Untested*: the app's tables give them the same capability flags as a tested light, and nobody has driven one.
+
+What is known so far:
+
+- **Works:** the Accent B7c (in the author's studio) and the MC (a user's report). Both are in the Tested table above.
+- **Does not work:** a user reports that an MT Pro (a mini pixel tube) on current fixture firmware shows its state in Home Assistant but ignores every command from the box, while other lights on the same mesh work ([issue 18](https://github.com/clwill/amble-home/issues/18)). By that report it obeys only commands sent from the amaran app's own mesh address, and the box deliberately uses an address of its own so that it and the app never get in each other's way. The cause is not known and there is no fix planned.
+- **Pixel tubes and bars** in general (the amaran PT tubes, INFINIBAR) are uncertain until someone reports one either way; the MT Pro is the only one anybody has tried.
 
 A handful of models have no capability entry in the app's table (*Unknown* in the repository table, 14 at the time of writing). For those the box falls back to on/off and brightness.
 
