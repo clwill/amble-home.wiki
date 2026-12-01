@@ -38,6 +38,8 @@ These fixtures have been driven from Home Assistant through amble-home with thei
 
 Any light in the amaran app's tables with the same capability flags as a tested one. The protocol does not change per model; only the flags do. That covers the COB lights (the 60/100/200/300 d, x, c and S series, Halo, Ray), the panels, the tubes (T series), the LED mats (F series), the Accent series, and the Aputure families the app knows (Light Storm, Electro Storm, Nova, INFINIBAR, INFINIMAT, Storm). The repository table lists each one as *Expected*, with what it maps.
 
+**One known exception.** A user reports that an Aputure MT Pro (a mini pixel tube) on current fixture firmware shows its state in Home Assistant but ignores every command from the box, while other lights on the same mesh work ([issue 18](https://github.com/clwill/amble-home/issues/18)). Nobody has driven another pixel tube or bar yet (the amaran PT tubes, INFINIBAR), so treat that family as uncertain until someone reports one either way.
+
 A handful of models have no capability entry in the app's table (*Unknown* in the repository table, 14 at the time of writing). For those the box falls back to on/off and brightness.
 
 **If you run a light that is not in the Tested table, please say so** on an [issue](https://github.com/clwill/amble-home/issues): the model, what you drove from Home Assistant, and what read back. It moves the row to Tested.
