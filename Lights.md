@@ -1,6 +1,6 @@
 amble-home is built and tested for **amaran** lights. Every amaran light proven so far speaks the same Bluetooth mesh and the same light commands, on current fixture firmware too, so what matters is not the model but **what the light can do**.
 
-**Aputure lights** (and the SGC tubes) pair in the amaran app as well and share many of the same commands, so they may work, and two do: the Accent B7c and the MC. One is reported not to, the MT Pro. The rest are untested and nothing is promised for them; if you run one, a report either way is welcome.
+**Aputure lights** (and the SGC tubes) pair in the amaran app as well and share many of the same commands, so they may work, and two do: the Accent B7c and the MC. Two are reported not to, the MT Pro and the MC Pro. The rest are untested and nothing is promised for them; if you run one, a report either way is welcome.
 
 The full model-by-model table is [docs/fixtures.md](https://github.com/clwill/amble-home/blob/main/docs/fixtures.md) in the repository, generated from the amaran app's own fixture tables (94 fixtures at the time of writing).
 
@@ -49,8 +49,8 @@ The amaran app also pairs Aputure's own lights (Light Storm, Electro Storm, Nova
 What is known so far:
 
 - **Works:** the Accent B7c (in the author's studio) and the MC (a user's report). Both are in the Tested table above.
-- **Does not work:** a user reports that an MT Pro (a mini pixel tube) on current fixture firmware shows its state in Home Assistant but ignores every command from the box, while other lights on the same mesh work ([issue 18](https://github.com/clwill/amble-home/issues/18)). By that report it obeys only commands sent from the amaran app's own mesh address, and the box deliberately uses an address of its own so that it and the app never get in each other's way. The cause is not known and there is no fix planned.
-- **Pixel tubes and bars** in general (the amaran PT tubes, INFINIBAR) are uncertain until someone reports one either way; the MT Pro is the only one anybody has tried.
+- **Does not work:** two users report that an MT Pro (a mini pixel tube) and an MC Pro show their state in Home Assistant but ignore every command from the box, while other lights on the same mesh work ([issue 18](https://github.com/clwill/amble-home/issues/18)). By the first report the light obeys only commands sent from the amaran app's own mesh address, and the box deliberately uses an address of its own so that it and the app never get in each other's way. The cause is not known and there is no fix yet.
+- **A possible pattern.** Both of those lights show *BLE firmware 1.69* on *BLE hardware 2.0* in the amaran app's firmware screen, and an MC that works shows BLE hardware 1.0. Two reports are not proof, but if your light shows BLE hardware 2.0, please say on the issue whether it works.
 
 A handful of models have no capability entry in the app's table (*Unknown* in the repository table, 14 at the time of writing). For those the box falls back to on/off and brightness.
 
