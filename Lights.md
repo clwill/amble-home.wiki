@@ -50,7 +50,7 @@ What is known so far:
 
 - **Works:** the Accent B7c (in the author's studio) and the MC (a user's report). Both are in the Tested table above.
 - **Does not work:** two users report that an MT Pro (a mini pixel tube) and an MC Pro show their state in Home Assistant but ignore every command from the box, while other lights on the same mesh work ([issue 18](https://github.com/clwill/amble-home/issues/18)). By the first report the light obeys only commands sent from the amaran app's own mesh address, and the box deliberately uses an address of its own so that it and the app never get in each other's way. The cause is not known and there is no fix yet.
-- **A possible pattern.** Both of those lights show *BLE firmware 1.69* on *BLE hardware 2.0* in the amaran app's firmware screen, and an MC that works shows BLE hardware 1.0. Two reports are not proof, but if your light shows BLE hardware 2.0, please say on the issue whether it works.
+- **Not the Bluetooth module.** Both of those lights show *BLE firmware 1.69* on *BLE hardware 2.0* in the amaran app's firmware screen, but so does an amaran P60c that works, so that is not what sets them apart. If you run an MT Pro or MC Pro, or another Aputure light, a report either way on the issue helps.
 
 A handful of models have no capability entry in the app's table (*Unknown* in the repository table, 14 at the time of writing). For those the box falls back to on/off and brightness.
 
