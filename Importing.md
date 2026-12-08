@@ -55,6 +55,20 @@ Added a light, removed one, renamed one, or re-paired your mesh? The amaran app 
 
 Two fixtures that the app lists on the same mesh address are a sign of a re-pair in the app: the newer record is kept and the older one skipped as a duplicate.
 
+## Advanced (experimental): send as the amaran app
+
+Most people never need this. At the bottom of the Edit page, from 1.2.0, there is one checkbox, **Send as the amaran app**, off by default.
+
+A few Aputure lights (the MC Pro and MT Pro so far) only obey the amaran app. With the option on, the box sends its commands from the app's mesh address, so those lights obey the box too. Check the box, press **Apply and restart**, and wait for the page to say *On*; the box restarts once. The Home page then says the box is sending as the amaran app. Turning it off works the same way and puts the box back on its own address.
+
+What to know before you turn it on:
+
+- **It applies to every light on that box,** not only the ones that need it.
+- **It is experimental.** It has run for days on a bench beside the amaran app, through switching lights in the app and pairing a light again, with nothing lost. It has not been proven over months, and a fixture firmware update in the amaran app with the option on has not been tried. If you want to be careful, turn it off before a firmware update and on again afterwards.
+- **If lights start ignoring the amaran app or the box,** turn it off and tell us on [GitHub](https://github.com/clwill/amble-home/issues).
+- **Do not turn it on for two boxes on the same lights.**
+- After you pair a light again in the amaran app it may have a new mesh address; fetch and Save as usual (*When things change in the amaran app*, above).
+
 ## What is on the box afterwards
 
 The mesh network key, the application key, and for each checked fixture its hardware address, mesh address, name and capability flags. They sit in the box's flash storage (NVS) in plain form, like the Wi-Fi password ESPHome keeps there. Nothing about your mesh is ever sent off the box except in the mesh messages to your own lights, and nothing identifies a fixture in the box's logs beyond "fixture 3".

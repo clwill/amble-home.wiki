@@ -36,6 +36,8 @@ Problems by stage, then how to recover a box, then how to report what is left.
 - **Home Assistant lags behind the app.** By design the box asks each light every 15 seconds; a change made in the app shows within that time. **Re-sync fixtures** asks now.
 - **Commands are ignored after an erase and re-import.** Rare, and explained on [[Updating]]: the box came back on a mesh address it had used before. Erase and flash once more.
 - **Mesh send failures above zero.** The radio stack refused to queue a message. Press **Restart** on the device page; if it keeps climbing, report it with the counters.
+- **One light shows its state but ignores every command, while the others work.** An Aputure MC Pro or MT Pro does this: it obeys only the amaran app's mesh address. From 1.2.0, turn on **Send as the amaran app** under *Advanced (experimental)* on the Edit page ([[Importing]]). For any other model, please report it.
+- **Lights ignore the amaran app or the box after you turned on *Send as the amaran app*.** Turn it off (Edit page, Advanced) and tell us on GitHub which lights and what you saw.
 - **A light does something odd in color mode.** Color temperature and color are exclusive on the fixture; the last one sent wins. Set the one you want again.
 
 ## Home Assistant
